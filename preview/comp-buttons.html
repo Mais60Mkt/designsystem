@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Buttons" subtitle="Primary purple, green CTA, soft, header & footer" viewport="700x220" -->
+<html><head><meta charset="utf-8"><title>Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body{margin:0;padding:22px;background:#fff;font-family:var(--m60-font-sans)}
+  .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+  .lbl{font:300 11px/1 var(--m60-font-sans);color:var(--m60-ink-500);min-width:90px;letter-spacing:.04em;text-transform:uppercase}
+  .btn{font-family:var(--m60-font-sans);font-weight:300;font-size:16px;border:1px solid rgba(219,219,219,0.35);border-radius:3px;padding:12px 22px;cursor:pointer;letter-spacing:.01em}
+  .btn-primary{background:var(--m60-purple-600);color:#fff;border:none}
+  .btn-green{background:var(--m60-green-500);color:var(--m60-ink-900);font-size:16px}
+  .btn-soft{background:var(--m60-green-050);color:var(--m60-ink-900)}
+  .btn-header{background:var(--m60-purple-600);color:#fff;border-radius:7px;padding:10px 22px;border:none;font-size:17px}
+  .btn-footer{background:rgba(67,4,148,0.77);color:#fff;border-radius:8px;padding:9px 22px;border:none;font-size:15px}
+</style></head>
+<body>
+<div class="row"><span class="lbl">Primary</span><button class="btn btn-primary">Quero Contratar</button><button class="btn btn-green">Falar com Consultor</button></div>
+<div class="row"><span class="lbl">Soft</span><button class="btn btn-soft">Sou Paciente</button><button class="btn btn-primary">Quero saber como funciona</button></div>
+<div class="row"><span class="lbl">In context</span><button class="btn btn-header">Quero Contratar</button><button class="btn btn-footer">Quero Contratar</button></div>
+</body></html>

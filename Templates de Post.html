@@ -1,0 +1,187 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Templates de Post" subtitle="6 modelos de post (arraste suas fotos) — estilos reais do perfil" viewport="1320x1400" -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mais60 · Templates de Post</title>
+<link rel="stylesheet" href="colors_and_type.css">
+<link rel="stylesheet" href="ui_kits/posts/posts.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  body { background: #FBFAF7; }
+  /* preview scale: 1080 → 432px */
+  .post-scale { --s: 0.4; transform: scale(var(--s)); transform-origin: top left; }
+  .w1350 { width: 432px; height: 540px; }
+  .w1080 { width: 432px; height: 432px; }
+  .scrim-b { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(0,0,0,.42) 0%, rgba(0,0,0,.12) 32%, rgba(0,0,0,.12) 64%, rgba(0,0,0,.48) 100%); pointer-events:none; }
+  .scrim-c { position:absolute; inset:0; background:linear-gradient(to top, rgba(46,4,102,.62) 0%, rgba(46,4,102,.05) 58%); pointer-events:none; }
+  .tshadow { text-shadow: 0 2px 18px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.4); }
+</style>
+</head>
+<body>
+<div class="kit">
+  <div class="kit-head">
+    <h1 class="kit-title">Templates de Post — Mais60</h1>
+    <p class="kit-lede">Modelos prontos baseados nos posts reais do perfil, usando a paleta e a tipografia oficiais do brandbook. <b>Arraste uma foto sua</b> para qualquer área de imagem (ela fica salva), e edite os textos direto na tela. Tamanhos no padrão Instagram.</p>
+  </div>
+
+  <div class="kit-grid">
+
+    <!-- ───────────── 1 · Pergunta reflexiva ───────────── -->
+    <div class="kit-item">
+      <div class="kit-label"><b>Pergunta reflexiva</b><span>1080×1350 · Feed retrato</span></div>
+      <div class="post-frame"><div class="w1350"><div class="post-scale">
+        <div class="post post-1350">
+          <image-slot id="p1-top" src="assets/cuide-saude-bg.jpg" shape="rect" placeholder="Solte uma foto"
+                      style="position:absolute;left:0;top:0;width:1080px;height:675px"></image-slot>
+          <image-slot id="p1-bot" src="assets/hero-background.jpg" shape="rect" placeholder="Solte uma foto"
+                      style="position:absolute;left:0;top:675px;width:1080px;height:675px"></image-slot>
+          <div class="scrim-b" style="top:0;height:675px"></div>
+          <div class="scrim-b" style="top:675px;height:675px"></div>
+          <div style="position:absolute;left:0;top:230px;width:1080px;text-align:center">
+            <div class="tshadow" style="font-weight:300;font-size:60px;color:#fff">Qual foi a</div>
+            <div class="post-script tshadow" style="font-size:150px">última vez...</div>
+          </div>
+          <div style="position:absolute;left:0;top:860px;width:1080px;text-align:center">
+            <div class="tshadow" style="font-weight:300;font-size:60px;color:#fff">que você fez</div>
+            <div class="post-script tshadow" style="font-size:150px">algo novo?</div>
+          </div>
+          <div class="post-logo-pill" style="right:60px;bottom:56px"><img src="assets/logo-mais60-roxo.png" alt="mais60"></div>
+        </div>
+      </div></div></div>
+      <p class="kit-note">Duas fotos empilhadas + frase em duas partes. A palavra de destaque usa o traço manuscrito em verde. Bom para engajamento e lembrança de marca.</p>
+    </div>
+
+    <!-- ───────────── 2 · Informativo de saúde ───────────── -->
+    <div class="kit-item">
+      <div class="kit-label"><b>Informativo de saúde</b><span>1080×1350 · Feed retrato</span></div>
+      <div class="post-frame"><div class="w1350"><div class="post-scale">
+        <div class="post post-1350 post-bg-purple">
+          <div class="post-dots-white" style="left:0;top:0;width:1080px;height:460px;opacity:.45"></div>
+          <!-- photo circle top-right -->
+          <div class="post-circle" style="right:70px;top:70px;width:300px;height:300px;background:rgba(255,255,255,.10)"></div>
+          <image-slot id="p2-photo" src="assets/hero-acompanhamento.png" shape="circle" placeholder="Foto"
+                      style="position:absolute;right:96px;top:96px;width:300px;height:300px"></image-slot>
+          <!-- headline -->
+          <div style="position:absolute;left:80px;top:110px;width:600px">
+            <h2 class="post-h" style="font-size:86px;color:#fff">Saúde e<br>proteção</h2>
+            <div style="margin-top:18px"><span class="post-pill" style="font-size:50px">andam juntos</span></div>
+          </div>
+          <!-- accent squares -->
+          <div class="post-sq post-sq--green"  style="left:64px;top:452px"></div>
+          <div class="post-sq post-sq--orange post-sq--sm" style="left:118px;top:466px"></div>
+          <!-- white body card -->
+          <div class="post-card post-card--white post-card--pad" style="left:80px;top:510px;width:920px;height:590px">
+            <p class="post-body" style="font-size:36px;color:var(--m60-purple)">Com a chegada do frio, as doenças respiratórias pedem mais atenção — especialmente para quem tem mais de 60 anos.</p>
+            <p class="post-body" style="font-size:36px;color:var(--m60-purple);margin-top:26px">Manter as vacinas em dia é uma das formas mais simples de <span class="post-strong">cuidar de você e de quem você ama.</span></p>
+            <p class="post-body post-em" style="font-size:36px;margin-top:26px">Fique em dia com as vacinas da Gripe, Pneumonia e Covid-19.</p>
+          </div>
+          <!-- phone CTA -->
+          <div class="post-cta" style="left:80px;bottom:64px;width:920px">
+            <div class="post-cta-phone">
+              <span class="ic">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1l-2.22 2.2Z"/></svg>
+              </span>
+              <span class="label"><small>Dúvidas? Fale com a nossa equipe</small><b>(31) 2513-0552</b></span>
+            </div>
+            <div class="post-cta-divider"></div>
+            <img class="logo" src="assets/logo-mais60-roxo.png" alt="mais60">
+          </div>
+        </div>
+      </div></div></div>
+      <p class="kit-note">Fundo roxo em degradê + meio-tom branco. Título com pílula verde, foto em círculo, bloco de texto em card branco e barra de contato. Modelo "carro-chefe" para conteúdo educativo.</p>
+    </div>
+
+    <!-- ───────────── 3 · Carrossel — Capa ───────────── -->
+    <div class="kit-item">
+      <div class="kit-label"><b>Carrossel — Capa</b><span>1080×1350 · Slide 1</span></div>
+      <div class="post-frame"><div class="w1350"><div class="post-scale">
+        <div class="post post-1350">
+          <image-slot id="p3-photo" src="assets/cuide-saude-bg.jpg" shape="rect" placeholder="Solte uma foto"
+                      style="position:absolute;left:0;top:0;width:1080px;height:1350px"></image-slot>
+          <div class="post-dots" style="left:-40px;top:-40px;width:360px;height:360px;background-image:var(--m60-dots-white);opacity:.7"></div>
+          <div class="post-circle post-circle--dotted" style="left:-120px;top:-120px;width:340px;height:340px"></div>
+          <!-- purple card bottom -->
+          <div class="post-card post-card--purple post-card--pad" style="left:60px;right:60px;bottom:60px;width:auto">
+            <h3 class="post-h" style="font-size:62px;color:#fff;line-height:1.12">O que fazer quando um idoso <span class="post-em">pergunta ou repete a mesma coisa</span> várias vezes?</h3>
+            <img src="assets/logo-mais60-branco.png" alt="mais60" style="height:54px;margin-top:36px;display:block">
+          </div>
+          <div class="post-arrow" style="right:40px;top:640px">›</div>
+          <div class="post-dots-ind" style="left:80px;top:80px"><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+      </div></div></div>
+      <p class="kit-note">Capa de carrossel: foto cheia, textura de meio-tom no canto, pergunta no card roxo com palavra-chave em verde. O ‹ › e os pontos indicam que é deslizável.</p>
+    </div>
+
+    <!-- ───────────── 4 · Carrossel — Conteúdo ───────────── -->
+    <div class="kit-item">
+      <div class="kit-label"><b>Carrossel — Conteúdo</b><span>1080×1350 · Slide interno</span></div>
+      <div class="post-frame"><div class="w1350"><div class="post-scale">
+        <div class="post post-1350 post-bg-cream">
+          <div class="post-lattice"></div>
+          <img src="assets/logo-mais60-roxo.png" alt="mais60" style="position:absolute;left:80px;top:70px;height:46px">
+          <image-slot id="p4-photo" src="assets/cuide-saude-bg.jpg" shape="rounded" radius="32" placeholder="Solte uma foto"
+                      style="position:absolute;left:90px;top:230px;width:900px;height:560px;box-shadow:0 24px 60px rgba(46,4,102,.18)"></image-slot>
+          <div style="position:absolute;left:110px;top:870px;width:860px;text-align:center">
+            <p class="post-body" style="font-size:46px;color:var(--m60-purple);line-height:1.45">Antes de responder com irritação, lembre-se sempre: essa repetição <span class="post-em">não é “teimosia”.</span> Pode ser insegurança, ansiedade, esquecimento ou um sinal de algo que precisa ser avaliado.</p>
+          </div>
+          <div class="post-arrow post-arrow--ghost" style="left:28px;top:643px">‹</div>
+          <div class="post-arrow post-arrow--ghost" style="right:28px;top:643px">›</div>
+          <div class="post-dots-ind post-dots-ind--dark" style="left:0;right:0;justify-content:center;bottom:54px"><i></i><i class="on"></i><i></i><i></i></div>
+        </div>
+      </div></div></div>
+      <p class="kit-note">Slide interno: fundo creme com a trama geométrica fina, foto emoldurada com cantos arredondados e texto em roxo com destaque em verde. Mantém o ritmo do carrossel.</p>
+    </div>
+
+    <!-- ───────────── 5 · Destaque / chamada ───────────── -->
+    <div class="kit-item">
+      <div class="kit-label"><b>Destaque / chamada</b><span>1080×1350 · Feed retrato</span></div>
+      <div class="post-frame"><div class="w1350"><div class="post-scale">
+        <div class="post post-1350">
+          <image-slot id="p5-photo" src="assets/hero-background.jpg" shape="rect" placeholder="Solte uma foto"
+                      style="position:absolute;left:0;top:0;width:1080px;height:1350px"></image-slot>
+          <div class="scrim-c"></div>
+          <img src="assets/logo-mais60-branco.png" alt="mais60" style="position:absolute;right:64px;top:64px;height:46px">
+          <div class="post-card post-card--purple post-card--pad" style="left:70px;bottom:150px;width:620px">
+            <h3 class="post-h" style="font-size:64px;color:#fff;line-height:1.08">Muito além do<br><span class="post-em">cuidado individual</span></h3>
+            <p class="post-sub" style="font-size:36px;color:#fff;margin-top:22px">Conheça nossos grupos multiprofissionais</p>
+          </div>
+          <div class="post-dots-ind" style="left:0;right:0;justify-content:center;bottom:60px"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div></div></div>
+      <p class="kit-note">Foto cheia + card roxo com título em duas cores (branco + verde) e subtítulo. Ideal para anunciar serviços, grupos e campanhas.</p>
+    </div>
+
+    <!-- ───────────── 6 · Frase / quadrado ───────────── -->
+    <div class="kit-item">
+      <div class="kit-label"><b>Frase de marca</b><span>1080×1080 · Feed quadrado</span></div>
+      <div class="post-frame"><div class="w1080"><div class="post-scale">
+        <div class="post post-1080 post-bg-purple">
+          <div class="post-dots-white" style="left:0;top:0;width:1080px;height:1080px;opacity:.35"></div>
+          <div class="post-sq post-sq--green"  style="left:80px;top:120px"></div>
+          <div class="post-sq post-sq--orange post-sq--sm" style="left:134px;top:134px"></div>
+          <div class="post-sq post-sq--green post-sq--sm" style="right:96px;bottom:230px"></div>
+          <div class="post-sq post-sq--amber" style="right:80px;bottom:184px"></div>
+          <div style="position:absolute;left:90px;right:90px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
+            <div class="post-eyebrow" style="color:var(--m60-green)">Mais cuidado para mais saúde</div>
+            <h2 class="post-h" style="font-size:84px;color:#fff;line-height:1.08">Envelhecer é viver <span class="post-em">mais e melhor</span> — com você no centro do cuidado.</h2>
+          </div>
+          <div class="post-logo-pill" style="left:0;right:0;margin:0 auto;bottom:70px;width:max-content"><img src="assets/logo-mais60-roxo.png" alt="mais60"></div>
+        </div>
+      </div></div></div>
+      <p class="kit-note">Formato quadrado para frases e propósito de marca. Fundo roxo, quadrados de destaque (verde/laranja/âmbar) e logo em pílula. Tom de voz "de igual para igual".</p>
+    </div>
+
+  </div>
+
+  <div class="kit-tip">
+    <b>Como usar:</b> arraste qualquer imagem para as áreas de foto — ela é salva automaticamente e aparece em downloads e compartilhamentos. Clique nos textos para editar. Cores e fontes vêm do design system oficial (<b>colors_and_type.css</b>). Tamanho mínimo de fonte em arte: <b>60px</b> no canvas de 1080 (regra §5.1 do brandbook).
+  </div>
+</div>
+
+<script src="ui_kits/posts/image-slot.js"></script>
+</body>
+</html>

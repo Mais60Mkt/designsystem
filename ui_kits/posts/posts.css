@@ -1,0 +1,177 @@
+/* ============================================================
+   Mais60 — Social / Post decorative system
+   Tokens come from colors_and_type.css. This file adds the
+   visual vocabulary observed across the brand's real posts:
+   halftone dots, thin lattice pattern, rounded accent squares,
+   purple cards, green highlight pills, logo pill, phone CTA.
+   Canvas is authored at 1080px width; scale to preview.
+   ============================================================ */
+
+/* ─── Canvas ───────────────────────────────────────────────── */
+.post {
+  position: relative;
+  width: 1080px;
+  overflow: hidden;
+  background: #fff;
+  font-family: var(--m60-font-sans);
+  color: #fff;
+  flex: none;
+}
+.post-1080 { height: 1080px; }   /* feed square */
+.post-1350 { height: 1350px; }   /* portrait / carousel */
+.post-1920 { height: 1920px; }   /* story */
+
+/* Preview scaler — wrap a .post in this and set --s (scale) */
+.post-frame { display: inline-block; border-radius: 14px; overflow: hidden; box-shadow: var(--m60-shadow-post); }
+.post-scale { transform: scale(var(--s, 0.36)); transform-origin: top left; }
+.post-scale-wrap { overflow: hidden; }
+
+/* ─── Backgrounds ──────────────────────────────────────────── */
+.post-bg-purple   { background: var(--m60-grad-purple); }
+.post-bg-purple-flat { background: var(--m60-purple); }
+.post-bg-cream    { background: #F4F3EC; color: var(--m60-purple); }
+.post-bg-tint     { background: var(--m60-green-050); color: var(--m60-purple); }
+.post-bg-white    { background: #fff; color: var(--m60-purple); }
+
+/* ─── Halftone dots ────────────────────────────────────────── */
+.post-dots, .post-dots-white {
+  position: absolute; pointer-events: none;
+}
+.post-dots       { background-image: var(--m60-dots);       background-size: var(--m60-dots-size); }
+.post-dots-white { background-image: var(--m60-dots-white); background-size: var(--m60-dots-size); }
+
+/* ─── Thin lattice / diamond pattern (cream content slides) ── */
+.post-lattice {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    repeating-linear-gradient( 45deg, rgba(39,204,149,0.28) 0 1.5px, transparent 1.5px 46px),
+    repeating-linear-gradient(-45deg, rgba(39,204,149,0.28) 0 1.5px, transparent 1.5px 46px);
+}
+
+/* ─── Accent squares (rounded) — use in clusters of 2–3 ────── */
+.post-sq { position: absolute; width: 46px; height: 46px; border-radius: 12px; }
+.post-sq--green  { background: var(--m60-green); }
+.post-sq--orange { background: var(--m60-orange); }
+.post-sq--purple { background: var(--m60-purple); }
+.post-sq--blue   { background: var(--m60-blue); }
+.post-sq--amber  { background: var(--m60-amber); }
+.post-sq--sm { width: 32px; height: 32px; border-radius: 9px; }
+.post-sq--lg { width: 64px; height: 64px; border-radius: 18px; }
+
+/* ─── Green circle accent (optionally dotted) ──────────────── */
+.post-circle { position: absolute; border-radius: 50%; background: var(--m60-green); }
+.post-circle--dotted { background-image: var(--m60-dots-white); background-size: 16px 16px; }
+
+/* ─── Cards ────────────────────────────────────────────────── */
+.post-card { position: absolute; border-radius: 36px; }
+.post-card--purple { background: var(--m60-purple); color: #fff; }
+.post-card--purple-grad { background: var(--m60-grad-purple); color: #fff; }
+.post-card--white  { background: #fff; color: var(--m60-purple); }
+.post-card--pad { padding: 56px 60px; }
+
+/* ─── Typography for posts (min 60px on-art per §5.1) ──────── */
+.post-h {
+  font-family: var(--m60-font-display);
+  font-weight: 800;
+  font-size: 92px;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.post-h--sm { font-size: 72px; }
+.post-h--lg { font-size: 112px; }
+.post-eyebrow {
+  font-weight: 700; font-size: 30px; letter-spacing: 0.16em; text-transform: uppercase;
+  margin: 0 0 18px;
+}
+.post-body {
+  font-weight: 400; font-size: 40px; line-height: 1.5; margin: 0;
+}
+.post-body--lg { font-size: 46px; }
+.post-sub {
+  font-weight: 400; font-size: 38px; line-height: 1.4; margin: 14px 0 0; opacity: .96;
+}
+.post-strong { font-weight: 700; }
+
+/* Green emphasis text inside body copy */
+.post-em { color: var(--m60-green); font-weight: 700; }
+
+/* Green highlight pill behind a word (inline-block) */
+.post-pill {
+  display: inline-block;
+  background: var(--m60-green);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 14px;
+  padding: 2px 22px 6px;
+  line-height: 1.1;
+}
+
+/* Script accent (substitution — see README; original post used an
+   unnamed brush script not in the brandbook) */
+.post-script {
+  font-family: "Caveat", cursive;
+  color: var(--m60-green);
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+/* ─── Logo lockups ─────────────────────────────────────────── */
+.post-logo-pill {
+  position: absolute;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #fff; border-radius: 999px;
+  padding: 22px 44px;
+  box-shadow: 0 12px 40px rgba(46,4,102,0.18);
+}
+.post-logo-pill img { height: 46px; display: block; }
+.post-logo-plain { position: absolute; }
+.post-logo-plain img { display: block; }
+
+/* ─── Phone CTA lockup (white pill) ────────────────────────── */
+.post-cta {
+  position: absolute;
+  display: flex; align-items: center; gap: 28px;
+  background: #fff; border-radius: 999px;
+  padding: 22px 40px;
+  box-shadow: 0 12px 40px rgba(46,4,102,0.16);
+}
+.post-cta-phone { display: flex; align-items: center; gap: 18px; color: var(--m60-purple); }
+.post-cta-phone .ic { width: 44px; height: 44px; border-radius: 50%; background: var(--m60-green); color: #fff;
+  display: flex; align-items: center; justify-content: center; flex: none; }
+.post-cta-phone .label { display: flex; flex-direction: column; line-height: 1.05; }
+.post-cta-phone .label small { font-size: 20px; font-weight: 600; letter-spacing: .04em; color: var(--m60-green-600); text-transform: uppercase; }
+.post-cta-phone .label b { font-size: 38px; font-weight: 700; }
+.post-cta-divider { width: 2px; height: 52px; background: var(--m60-ink-200); }
+.post-cta img.logo { height: 40px; display: block; }
+
+/* ─── Carousel affordances ─────────────────────────────────── */
+.post-arrow {
+  position: absolute; width: 64px; height: 64px; border-radius: 50%;
+  background: rgba(255,255,255,0.85); color: var(--m60-purple);
+  display: flex; align-items: center; justify-content: center; font-size: 30px;
+  box-shadow: 0 6px 20px rgba(46,4,102,0.15);
+}
+.post-arrow--ghost { background: transparent; border: 2px solid rgba(67,5,147,0.25); color: var(--m60-purple); box-shadow: none; }
+.post-dots-ind { position: absolute; display: flex; gap: 14px; }
+.post-dots-ind i { width: 16px; height: 16px; border-radius: 50%; background: rgba(255,255,255,0.45); }
+.post-dots-ind i.on { background: #fff; width: 40px; border-radius: 8px; }
+.post-dots-ind--dark i { background: rgba(67,5,147,0.25); }
+.post-dots-ind--dark i.on { background: var(--m60-purple); }
+
+/* ─── Image slots fill their box ───────────────────────────── */
+.post image-slot { display: block; }
+
+/* ─── Gallery shell ────────────────────────────────────────── */
+.kit { max-width: 1320px; margin: 0 auto; padding: 56px 40px 120px; font-family: var(--m60-font-sans); }
+.kit-head { margin-bottom: 8px; }
+.kit-title { font-weight: 700; font-size: 34px; color: var(--m60-purple); margin: 0 0 6px; }
+.kit-lede { font-weight: 300; font-size: 18px; line-height: 1.6; color: var(--m60-ink-600); max-width: 760px; margin: 0; }
+.kit-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(390px, 1fr)); gap: 48px; margin-top: 48px; align-items: start; }
+.kit-item { }
+.kit-label { display: flex; align-items: baseline; gap: 10px; margin-bottom: 14px; }
+.kit-label b { font-weight: 600; font-size: 16px; color: var(--m60-ink-800); }
+.kit-label span { font-weight: 300; font-size: 13px; color: var(--m60-ink-500); }
+.kit-note { font-weight: 300; font-size: 13.5px; line-height: 1.5; color: var(--m60-ink-600); margin: 14px 0 0; }
+.kit-tip { background: var(--m60-green-050); border-radius: 12px; padding: 16px 18px; font-weight: 300; font-size: 14px; line-height: 1.6; color: var(--m60-ink-700); margin-top: 40px; }
+.kit-tip b { font-weight: 600; color: var(--m60-purple); }

@@ -1,0 +1,273 @@
+/* ============================================================
+   Mais60 Design System — Colors & Type
+   Geriatric clinics (Brazil). Calm, serene, informative.
+   ============================================================ */
+
+/* Poppins — local brand fonts. Paths resolve relative to this CSS file (project root). */
+@font-face { font-family:"Poppins"; font-weight:100; font-style:normal;  src:url("fonts/Poppins-Thin.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:100; font-style:italic;  src:url("fonts/Poppins-ThinItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:200; font-style:normal;  src:url("fonts/Poppins-ExtraLight.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:200; font-style:italic;  src:url("fonts/Poppins-ExtraLightItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:300; font-style:normal;  src:url("fonts/Poppins-Light.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:300; font-style:italic;  src:url("fonts/Poppins-LightItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:400; font-style:normal;  src:url("fonts/Poppins-Regular.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:400; font-style:italic;  src:url("fonts/Poppins-Italic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:500; font-style:normal;  src:url("fonts/Poppins-Medium.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:500; font-style:italic;  src:url("fonts/Poppins-MediumItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:600; font-style:normal;  src:url("fonts/Poppins-SemiBold.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:600; font-style:italic;  src:url("fonts/Poppins-SemiBoldItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:700; font-style:normal;  src:url("fonts/Poppins-Bold.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:700; font-style:italic;  src:url("fonts/Poppins-BoldItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:800; font-style:normal;  src:url("fonts/Poppins-ExtraBold.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:800; font-style:italic;  src:url("fonts/Poppins-ExtraBoldItalic.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:900; font-style:normal;  src:url("fonts/Poppins-Black.ttf") format("truetype"); font-display:swap; }
+@font-face { font-family:"Poppins"; font-weight:900; font-style:italic;  src:url("fonts/Poppins-BlackItalic.ttf") format("truetype"); font-display:swap; }
+
+:root {
+  /* ════════════════════════════════════════════════════════════
+     OFFICIAL BRAND PALETTE (Brandbook v1.0, §4.4)
+     Six colors. Purple is the anchor; green is the primary accent;
+     orange / blue / amber are the supporting accent trio used on
+     decorative squares & highlights. E8F3F5 is the quiet tint.
+     ════════════════════════════════════════════════════════════ */
+
+  /* ─── Purple (PRIMARY / dominant) — official #430593 ──────── */
+  --m60-purple:       #430593;  /* ★ OFFICIAL brand purple (R67 G5 B147) */
+  --m60-purple-900:   #2E0466;  /* deepest, for gradients */
+  --m60-purple-800:   #380579;  /* gradient mid / hover */
+  --m60-purple-700:   #430593;  /* = official; logo, primary surfaces */
+  --m60-purple-600:   #5A1FA8;  /* lighter action purple */
+  --m60-purple-500:   #7D4FBE;  /* hover on 600 */
+  --m60-purple-100:   #EDE6F7;  /* tinted bg / chip bg */
+  --m60-purple-050:   #F6F2FB;  /* very subtle bg wash */
+  --m60-purple-alpha: rgba(67, 5, 147, 0.77);   /* brand purple at 77% (legacy web accent) */
+
+  /* ─── Green (PRIMARY accent) — official #27CC95 ───────────── */
+  --m60-green:        #27CC95;  /* ★ OFFICIAL green (R39 G204 B149) */
+  --m60-green-600:    #1FB07D;  /* pressed / darker */
+  --m60-green-500:    #27CC95;  /* = official; CTAs, highlight pills, emphasis text */
+  --m60-green-100:    #D6F3E6;  /* tint badge bg */
+  --m60-green-050:    #E8F3F5;  /* = official tint (R232 G243 B245) — quiet cool bg */
+
+  /* ─── Orange (accent) — official #FB5C3D ──────────────────── */
+  --m60-orange:       #FB5C3D;  /* ★ OFFICIAL orange (R251 G92 B61) — decorative squares, pops */
+  --m60-orange-600:   #E04A2E;  /* darker */
+  --m60-orange-500:   #FB5C3D;
+
+  /* ─── Blue (accent) — official #06AAFC ────────────────────── */
+  --m60-blue:         #06AAFC;  /* ★ OFFICIAL blue (R6 G170 B252) — accent, links, info */
+  --m60-blue-600:     #0590D6;  /* darker */
+
+  /* ─── Amber (accent) — official #FFA300 ───────────────────── */
+  --m60-amber:        #FFA300;  /* ★ OFFICIAL amber (R255 G163 B0) — accent, highlights */
+  --m60-amber-600:    #E08F00;  /* darker */
+
+  /* ─── Semantic status ─────────────────────────────────────── */
+  --m60-rating-yellow: #FFA300;  /* star rating uses brand amber */
+  --m60-instagram:     #ED1376;  /* social icon */
+  --m60-facebook:      #557DBC;
+  --m60-youtube:       #FF0000;
+  --m60-whatsapp:      #25D366;
+
+  /* ─── Neutrals (warm-cool gray scale) ─────────────────────── */
+  --m60-ink-900:      #0C0004;  /* near-black for dense body copy */
+  --m60-ink-800:      #111518;  /* headings */
+  --m60-ink-700:      #626262;  /* nav link text */
+  --m60-ink-600:      #7A7A7A;  /* body copy on white (MOST COMMON) */
+  --m60-ink-500:      #868691;  /* disabled / light-on-dark copy */
+  --m60-ink-400:      #687279;  /* muted secondary */
+  --m60-ink-300:      #CCCCCC;  /* dividers / quiet fills */
+  --m60-ink-200:      #E0E0E0;  /* borders */
+  --m60-ink-150:      #EEEEEE;  /* very light border / hairline */
+  --m60-ink-100:      #F4F4F4;  /* review card bg */
+  --m60-ink-075:      #F2F2F2;  /* footer bg */
+  --m60-ink-050:      #F9FAFB;  /* top utility bar bg */
+  --m60-white:        #FFFFFF;
+
+  /* ─── Surfaces & backgrounds ──────────────────────────────── */
+  --m60-surface:         var(--m60-white);
+  --m60-surface-muted:   var(--m60-ink-050);
+  --m60-surface-footer:  var(--m60-ink-075);
+  --m60-surface-sunken:  var(--m60-ink-100);
+
+  /* ─── Borders ─────────────────────────────────────────────── */
+  --m60-border-subtle:   rgba(0, 0, 0, 0.10);
+  --m60-border-hairline: var(--m60-ink-150);
+  --m60-border-default:  var(--m60-ink-200);
+
+  /* ─── Shadows — signature is soft, large-blur, low-opacity ── */
+  --m60-shadow-card:    0 20px 80px 0 rgba(104, 114, 121, 0.10);
+  --m60-shadow-button:  1px 6px 24px 0 rgba(7, 94, 84, 0.24);   /* used on floating WhatsApp btn */
+  --m60-shadow-popover: 0 1px 4px 0 rgba(0, 0, 0, 0.40);
+  --m60-shadow-focus:   0 0 0 3px rgba(67, 5, 147, 0.25);
+  --m60-shadow-post:    0 24px 60px 0 rgba(46, 4, 102, 0.18);  /* lifted card on social art */
+
+  /* ─── Brand gradients & decorative system (social / posts) ─── */
+  --m60-grad-purple:    linear-gradient(135deg, #5A1FA8 0%, #430593 55%, #2E0466 100%); /* @kind color */
+  --m60-grad-purple-soft: linear-gradient(140deg, #4E0FA0 0%, #380579 100%); /* @kind color */
+  /* Halftone dot texture — drop onto any block via background-image.
+     Tune dot color by overriding currentColor on the layer. */
+  --m60-dots:           radial-gradient(rgba(67,5,147,0.18) 22%, transparent 23%); /* @kind color */
+  --m60-dots-size:      18px 18px;
+  --m60-dots-white:     radial-gradient(rgba(255,255,255,0.16) 22%, transparent 23%); /* @kind color */
+
+  /* ─── Radii ───────────────────────────────────────────────── */
+  --m60-radius-xs:  2px;   /* hairline chips */
+  --m60-radius-sm:  3px;   /* CTA buttons, trust badge */
+  --m60-radius-md:  7px;   /* header button */
+  --m60-radius-lg:  12px;  /* review cards */
+  --m60-radius-xl:  15px;  /* content cards, hero panels */
+  --m60-radius-pill: 999px;
+
+  /* ─── Spacing scale (4px base) ────────────────────────────── */
+  --m60-sp-1:   4px;
+  --m60-sp-2:   8px;
+  --m60-sp-3:   12px;
+  --m60-sp-4:   16px;
+  --m60-sp-5:   20px;
+  --m60-sp-6:   24px;
+  --m60-sp-8:   32px;
+  --m60-sp-10:  40px;
+  --m60-sp-12:  48px;
+  --m60-sp-16:  64px;
+  --m60-sp-20:  80px;
+  --m60-sp-24:  96px;
+  --m60-sp-page: 315px;  /* page side padding at 1920w design */
+
+  /* ─── Typography ──────────────────────────────────────────── */
+  /* Primary: Poppins. Official fallback for legacy apps (Word etc): Montserrat.
+     Secondary display (logo dev / patterns only, NOT body): Omnes, Bebas Neue. */
+  --m60-font-sans: "Poppins", "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --m60-font-display: "Poppins", "Montserrat", sans-serif;  /* headlines on posts — use 700/800 */
+  --m60-font-icon: "Font Awesome 5 Free", "Font Awesome 6 Free", sans-serif; /* Figma uses FA Solid */
+  /* Social art rule (Brandbook §5.1): minimum on-art font size is 60px @1080 canvas. */
+  --m60-post-min-fs: 60px;
+
+  /* Weights — brand leans HEAVILY on 300 (Light/ExtraLight). 
+     700 is used for emphasis, pills, and strong statements. */
+  --m60-fw-light:     300; /* @kind font */
+  --m60-fw-regular:   400; /* @kind font */
+  --m60-fw-semibold:  600; /* @kind font */
+  --m60-fw-bold:      700; /* @kind font */
+
+  /* Base type */
+  --m60-fs-base:   16px;
+  --m60-lh-base:   1.65; /* @kind font */
+  --m60-tracking-tight:   -0.01em;
+  --m60-tracking-normal:   0;
+  --m60-tracking-wide:    0.03em;
+  --m60-tracking-caps:    0.18em; /* big label text letter-spacing, e.g. "ASSISTÊNCIA" */
+}
+
+/* ─── Global defaults ───────────────────────────────────────── */
+html { font-family: var(--m60-font-sans); }
+body {
+  margin: 0;
+  color: var(--m60-ink-800);
+  background: var(--m60-surface);
+  font: var(--m60-fw-light) var(--m60-fs-base)/var(--m60-lh-base) var(--m60-font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ============================================================
+   Semantic typography classes
+   All display/headline type is WEIGHT 300. This is distinctive
+   and intentional — it reads as calm, airy, and modern-serene.
+   ============================================================ */
+.m60-display {
+  font-weight: var(--m60-fw-light);
+  font-size: 56px;
+  line-height: 1.1;
+  letter-spacing: var(--m60-tracking-tight);
+  color: var(--m60-ink-800);
+}
+.m60-h1 {
+  font-weight: var(--m60-fw-light);
+  font-size: 35px;
+  line-height: 1.0;
+  color: var(--m60-ink-800);
+}
+.m60-h2 {
+  font-weight: var(--m60-fw-light);
+  font-size: 26px;
+  line-height: 1.3;
+  color: var(--m60-ink-800);
+}
+.m60-h2-strong {
+  font-weight: var(--m60-fw-bold);
+  font-size: 26px;
+  line-height: 1.65;
+  color: var(--m60-ink-900);
+}
+.m60-h3 {
+  font-weight: var(--m60-fw-light);
+  font-size: 21px;
+  line-height: 1.5;
+  color: var(--m60-ink-800);
+}
+.m60-h4 {
+  font-weight: var(--m60-fw-light);
+  font-size: 18px;
+  line-height: 1.4;
+  color: var(--m60-ink-800);
+}
+.m60-eyebrow {
+  font-weight: var(--m60-fw-bold);
+  font-size: 35px;
+  line-height: 1.0;
+  letter-spacing: var(--m60-tracking-caps);
+  color: var(--m60-white);
+  text-transform: uppercase;
+}
+.m60-p {
+  font-weight: var(--m60-fw-light);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--m60-ink-600);
+}
+.m60-p-sm {
+  font-weight: var(--m60-fw-light);
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--m60-ink-600);
+}
+.m60-p-lg {
+  font-weight: var(--m60-fw-light);
+  font-size: 20px;
+  line-height: 2.0;
+  color: var(--m60-ink-900);
+}
+.m60-nav {
+  font-weight: var(--m60-fw-light);
+  font-size: 17px;
+  line-height: 1.3;
+  color: var(--m60-ink-700);
+}
+.m60-caption {
+  font-weight: var(--m60-fw-light);
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--m60-ink-500);
+}
+.m60-micro {
+  font-weight: var(--m60-fw-bold);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--m60-ink-900);
+}
+.m60-link {
+  color: var(--m60-purple-700);
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+.m60-link:hover { color: var(--m60-purple-800); text-decoration: underline; }
+
+/* Accent heading — the "Acolhemos com amor" treatment */
+.m60-accent-heading {
+  font-family: var(--m60-font-sans);
+  font-weight: var(--m60-fw-light);
+  font-size: 22px;
+  line-height: 1.65;
+  color: var(--m60-purple-alpha);
+}
